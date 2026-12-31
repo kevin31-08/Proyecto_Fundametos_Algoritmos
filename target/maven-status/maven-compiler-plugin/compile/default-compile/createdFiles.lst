@@ -1,0 +1,12 @@
+servicio\ControladorSimulacion.class
+algoritmos\AlgoritmoReemplazo.class
+servicio\AnalizadorBelady.class
+algoritmos\AlgoritmoOptimo.class
+com\mycompany\simuladoralgoritmosfallos\SimuladorAlgoritmosFallos.class
+modelo\TipoAcontecimiento.class
+modelo\AcontecimientoSimulacion.class
+modelo\ResultadoSimulacion.class
+algoritmos\AlgoritmoLRU.class
+algoritmos\AlgoritmoFIFO.class
+modelo\ResultadoAnalisisBelady.class
+modelo\TipoAlgoritmo.class
